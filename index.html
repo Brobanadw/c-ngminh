@@ -1,0 +1,284 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #edf3fa;
+            color: #263b59;
+        }
+
+        header {
+            background-color: #142b4e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #24466f;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #78c7f5;
+        }
+
+        .banner {
+            background-color: #d8e9fa;
+            text-align: center;
+            padding: 35px 15px;
+        }
+
+        .banner h2 {
+            color: #174b85;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 25px auto;
+        }
+
+        .layout {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+        }
+
+        .thongtin {
+            width: 35%;
+        }
+
+        .noidung {
+            width: 65%;
+        }
+
+        section {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border: 1px solid #c8d9ed;
+            border-radius: 10px;
+        }
+
+        h3 {
+            color: #174b85;
+            border-left: 5px solid #4389c9;
+            padding-left: 12px;
+        }
+
+        img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        video {
+            width: 100%;
+            height: auto;
+        }
+
+        audio {
+            max-width: 100%;
+        }
+
+        li {
+            margin-bottom: 12px;
+            line-height: 1.5;
+        }
+
+        a {
+            color: #2469a5;
+        }
+
+        .media {
+            display: flex;
+            gap: 15px;
+        }
+
+        .media div {
+            width: 33.33%;
+            min-width: 0;
+        }
+
+        .muctieu {
+            background-color: #e0edfa;
+        }
+
+        footer {
+            background-color: #142b4e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 700px) {
+            .layout {
+                flex-direction: column;
+            }
+
+            .thongtin, .noidung {
+                width: 100%;
+            }
+
+            .media {
+                flex-direction: column;
+            }
+
+            .media div {
+                width: 100%;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 7px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>★ MY PROFILE ★</h1>
+    <p>Welcome to my personal website</p>
+</header>
+
+<nav>
+    <a href="#trangchu">Trang chủ</a>
+    <a href="#thongtin">Giới thiệu</a>
+    <a href="#thuvien">Thư viện</a>
+    <a href="#lienket">Liên kết</a>
+</nav>
+
+<div class="banner" id="trangchu">
+    <h2>HELLO! MÌNH LÀ NGUYỄN CÔNG MINH</h2>
+    <p>Học sinh lớp 12 | Yêu thích công nghệ và khám phá thế giới</p>
+</div>
+
+<div class="container">
+
+    <div class="layout">
+
+        <div class="thongtin">
+
+            <section id="thongtin">
+                <h3>01. THÔNG TIN CÁ NHÂN</h3>
+
+               
+                <ul>
+                    <li>Họ và tên: Nguyễn Công Minh</li>
+                    <li>Ngày sinh: 25/10/2009</li>
+                    <li>Lớp: 12C4</li>
+                    <li>Sở thích: Nghe nhạc, Chơi cầu lông</li>
+                    <li>Sở trường: Sử dụng máy tính, làm việc nhóm</li>
+                    
+                </ul>
+            </section>
+
+        </div>
+
+        <div class="noidung">
+
+            <section>
+                <h3>02. GIỚI THIỆU BẢN THÂN</h3>
+
+                <p>
+                    Xin chào! Mình là một học sinh lớp 12.
+                    Mình đam mê công nghệ, yêu thích anime,
+                    game và khám phá những điều mới mẻ.
+                    Mình luôn cố gắng học tập, rèn luyện
+                    bản thân và phát triển kỹ năng mỗi ngày.
+                </p>
+            </section>
+
+            <section id="thuvien">
+                <h3>03. THƯ VIỆN ĐA PHƯƠNG TIỆN</h3>
+
+                <div class="media">
+
+                    <div>
+                        <p>Hình ảnh yêu thích</p>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaKYr0aXPbl_RM94pvVDx4-ggG_iC6v2xyTOzE88ZtDA&s=10" alt="Hình ảnh yêu thích">
+                    </div>
+
+                    <div>
+                        <p>Video yêu thích</p>
+                        <video controls>
+                            <source src="video.mp4" type="video/mp4">
+                        </video>
+                    </div>
+
+                    <div>
+                        <p>Âm thanh yêu thích</p>
+                        <audio controls>
+                            <source src="nhac.mp3" type="audio/mpeg">
+                        </audio>
+                    </div>
+
+                </div>
+            </section>
+
+            <section id="lienket">
+                <h3>04. CÁC TRANG WEB HỮU ÍCH</h3>
+
+                <ul>
+                    <li>
+                        <a href="https://moet.gov.vn"
+                           target="_blank">
+                           Bộ Giáo dục và Đào tạo
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://www.microsoft.com"
+                           target="_blank">
+                           Microsoft - Công nghệ
+                        </a>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="muctieu">
+                <h3>05. MỤC TIÊU TƯƠNG LAI</h3>
+
+                <p>
+                    Mình mong muốn học tập thật tốt,
+                    phát triển kỹ năng công nghệ,
+                    theo đuổi đam mê và trở thành
+                    người có ích cho xã hội.
+                </p>
+            </section>
+
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>★ CẢM ƠN BẠN ĐÃ GHÉ THĂM ★</p>
+    <p>MY PORTFOLIO - NĂM HỌC 2026-2027</p>
+</footer>
+
+</body>
+</html>
